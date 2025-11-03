@@ -1,0 +1,32 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.venv/
+env/
+venv/
+
+# Bytecode, test caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Git and Docker internals
+.git/
+.gitignore
+docker-compose.yml
+Dockerfile
+
