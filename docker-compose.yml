@@ -20,16 +20,18 @@ services:
       start_period: 10s
 
   api:
-    build: ./src
+    build: ./api                     #for building image from source
+    #image:hz3rd/docker-api:latest   #for pulling image from Docker Hub
     volumes:
-      - ./src:/app
+      - ./api:/app
     ports:
       - "8000:8000"
     depends_on:
       - db
 
   frontend:
-    build: ./frontend
+    build: ./frontend                     #for building image from source
+    #image:hz3rd/docker-frontend:latest   #for pulling image from Docker Hub
     ports:
       - "3000:3000"
     volumes:
